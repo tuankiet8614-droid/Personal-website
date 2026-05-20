@@ -49,7 +49,7 @@ const Skills = () => {
   };
 
   return (
-    <section id="skills" className="py-20 px-4 sm:px-6 lg:px-8 relative">
+    <section id="skills" className="py-20 px-6 lg:px-8 relative">
       <div className="max-w-5xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -75,15 +75,15 @@ const Skills = () => {
             <motion.div
               key={index}
               variants={itemVariants}
-              className="neon-border p-6 rounded-xl backdrop-blur-sm"
+              className="neon-border p-6 rounded-xl bg-light-surface"
             >
               <h3 className="text-xl font-semibold text-neon-blue mb-4">{skillGroup.category}</h3>
               <div className="flex flex-wrap gap-2">
                 {skillGroup.skills.map((skill, idx) => (
                   <motion.span
                     key={idx}
-                    whileHover={{ scale: 1.05, boxShadow: '0 0 15px rgba(0, 217, 255, 0.5)' }}
-                    className="px-4 py-2 bg-dark-surface/50 border border-neon-blue/30 rounded-lg text-sm text-gray-300 cursor-pointer transition-all duration-300"
+                    whileHover={{ scale: 1.05, boxShadow: '0 0 15px rgba(0, 123, 255, 0.3)' }}
+                    className="px-4 py-2 bg-white border border-gray-200 rounded-lg text-sm text-gray-600 cursor-pointer transition-all duration-300 hover:border-neon-blue hover:text-neon-blue"
                   >
                     {skill}
                   </motion.span>
@@ -99,20 +99,20 @@ const Skills = () => {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4 }}
           viewport={{ once: true }}
-          className="mt-16 p-8 neon-border rounded-xl backdrop-blur-sm"
+          className="mt-16 p-8 neon-border rounded-xl bg-light-surface text-center"
         >
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div>
               <p className="text-3xl font-bold text-neon-blue mb-2">15+</p>
-              <p className="text-gray-400">Technical Skills</p>
+              <p className="text-gray-600">Technical Skills</p>
             </div>
             <div>
               <p className="text-3xl font-bold text-neon-purple mb-2">5+</p>
-              <p className="text-gray-400">Research Projects</p>
+              <p className="text-gray-600">Research Projects</p>
             </div>
             <div>
               <p className="text-3xl font-bold text-neon-pink mb-2">100%</p>
-              <p className="text-gray-400">Passion for Learning</p>
+              <p className="text-gray-600">Passion for Learning</p>
             </div>
           </div>
         </motion.div>

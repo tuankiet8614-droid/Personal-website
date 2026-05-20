@@ -33,7 +33,7 @@ const Hero = () => {
   };
 
   return (
-    <section id="hero" className="min-h-screen flex flex-col justify-center relative overflow-hidden pt-24 pb-12 px-4 sm:px-6 lg:px-8">
+    <section id="hero" className="min-h-screen flex flex-col justify-center relative overflow-hidden pt-24 pb-12 px-6 lg:px-8">
       <div className="absolute inset-0 -z-10">
         <div className="absolute top-20 left-10 w-96 h-96 bg-neon-blue/10 rounded-full filter blur-3xl opacity-70"></div>
         <div className="absolute bottom-20 right-10 w-96 h-96 bg-neon-purple/10 rounded-full filter blur-3xl opacity-70"></div>
